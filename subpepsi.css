@@ -1,0 +1,271 @@
+*{
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+body{
+    padding: 0;
+    margin: 0;
+}
+
+.navbar{
+    background-color: #0025ff;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    position: fixed;
+    
+}
+
+.navList{
+    list-style-type: none;
+    width: 70%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-left:10px ;
+    
+}
+
+.navList li{
+   margin: 0 20px;
+}
+
+.navList li a{
+    text-decoration: none;
+    color: white;
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+.navList>.nav_logo{
+    text-indent: -999999px;
+    background-image: url(https://www.pepsi.com/en-us/refresh082123/images/PepsiLogo@3x.png);
+    background-repeat: no-repeat;
+    width: 60px;
+    height: 60px;
+    background-size: cover;
+    margin-right: 2rem;
+}
+
+.buyBotton{
+    border: 2px solid white;
+    border-radius: 1.8em;
+    text-align: center;
+   
+    padding: 5px;
+    width: 200px;
+    margin: auto;
+    
+    
+
+}
+
+.buyBotton a{
+    text-decoration: none;
+    text-align: center;
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+    
+  
+}
+
+.buyBotton a:hover{
+    color: #0025ff;
+    background-color: white;
+}
+
+.videosection{
+    margin: 0;
+    background-color: black;
+}
+
+#myVideo{
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+}
+
+
+.y125{
+
+    padding: 50px 0 100px 0;
+    background-color: black;
+    
+}
+
+.y125 h2{
+    line-height: 50px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-size: 70px;
+    margin: 0;
+    text-transform: uppercase;
+
+}
+
+.y125 h3{
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-size: 42px;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+
+.uny125{
+    margin-top: 60px;
+}
+
+.uny125 p{
+    text-align: center;
+}
+
+.uny125 a{
+    color: white;
+    font-size: 60px;
+    text-transform: uppercase;
+    text-decoration: none;
+    background-color: #0025ff;
+    padding: 20px;
+}
+
+.section2{
+    margin: -6px;
+}
+
+.section2 img{
+    width: 100%;
+    height: 100%;
+
+}
+
+.section3 div{
+    margin: -5px;
+   
+}
+
+.section3 video{
+    width: 100%;
+    height: 100%;
+}
+
+.section4{
+    background-color: black;
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding-bottom: 3em;
+}
+
+.followPepsi{
+    width: 100%;
+    
+}
+
+.followPepsi h2{
+    color: #0025ff;
+    text-align: center;
+    margin: 0;
+    padding: 1%;
+    font-size: 55px;
+    text-transform: uppercase;
+    font-weight: bold;
+
+}
+
+.containersixpic{
+    display: flex;
+    flex-flow: row nowrap;
+    width: 90%;
+    height: auto;
+    margin: auto;
+    margin-top: 0;
+    font-size: 0;
+    border: 5px solid #0025ff;
+    
+}
+
+#sixpic{
+    width: 100%;
+}
+
+.pic{
+    width: 100%;
+}
+
+#footer{
+    background-color: #0025ff;
+    padding: 0px;
+}
+
+.footer_container{
+    padding: 90px 0px 10px 50px;
+    width: 100%;
+}
+
+
+.footerimgcontainer{
+    display: inline-block;
+    width: 101px;
+    height: 101px;
+    
+   
+}
+
+.footer_logo{
+    width: 100%;
+    height: 100%;
+    
+}
+
+.footer_list_container{
+    display: inline-block;
+    list-style-type:none;
+    position: relative;
+    bottom: 17px;
+    left: 350px;
+    column-count: 3;
+    width: 800px;
+}
+
+.footer_list{
+    margin: 3px;
+    padding:5px 15px 1px 5px;
+    font-size: 19px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.footer_list a{
+    text-decoration: none;
+    color: white;
+}
+
+.footer_contact{
+    display: block;
+    width: 450px;
+    height: 50px;
+    position: relative;
+    left: 1500px;
+    bottom: 105px;
+}
+
+
+.contact-link img{
+    width: 30px;
+    height: 30px;
+    margin: 10px;
+}
+
+
+
+
+
